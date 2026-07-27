@@ -1,0 +1,56 @@
+# ==========================================================
+#  MPLAB X / XC16 / XC8 — build artifacts and IDE files
+# ==========================================================
+
+# Build output
+build/
+dist/
+debug/
+.generated_files/
+*.o
+*.p1
+*.d
+*.pre
+*.lst
+*.sym
+*.map
+*.sdb
+*.cof
+*.hxl
+*.elf
+
+# Compiled/linked binaries
+#*.hex
+*.bin
+
+# XC16 / XC8 / assembler intermediate files
+*.as
+*.obj
+*.rlf
+*.cmf
+*.mum
+*.hzl
+
+# ==========================================================
+#  MPLAB X project — keep shared config, ignore local/private
+# ==========================================================
+nbproject/private/
+nbproject/Package-*.bash
+nbactions.xml
+
+# ==========================================================
+#  Proteus — backups and workspace/user files
+# ==========================================================
+proteus/Project Backups/
+*.pdsbak
+*.pdsprj.*.workspace
+
+# ==========================================================
+#  OS / editor cruft
+# ==========================================================
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
